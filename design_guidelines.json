@@ -1,0 +1,76 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast) with Editorial Tech Twist",
+  "design_philosophy": "Bloomberg Terminal meets morning newspaper digest. A high-end marketing intelligence product. Focus on high-contrast readability, typography-driven hierarchy, and stark editorial layouts. No generic purple/violet gradients. Dense data presentation fused with elegant editorial storytelling.",
+  "colors": {
+    "background": "#F4F2EF",
+    "surface": "#FFFFFF",
+    "primary": "#111111",
+    "text_main": "#111111",
+    "text_muted": "#666666",
+    "border": "#222222",
+    "accent_danger": "#E63946",
+    "accent_success": "#2A9D8F",
+    "accent_ai_insight": "#E9C46A"
+  },
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "IBM Plex Sans",
+    "mono_font": "IBM Plex Mono",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-heading font-black",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-heading font-bold",
+    "h3": "text-xl sm:text-2xl tracking-tight font-heading font-semibold",
+    "h4": "text-lg sm:text-xl tracking-tight font-heading font-medium",
+    "body": "text-base font-body leading-relaxed text-text-main",
+    "mono_labels": "text-xs font-mono uppercase tracking-[0.2em] text-text-muted",
+    "font_install_instructions": "Ensure you import Playfair Display, IBM Plex Sans, and IBM Plex Mono from Google Fonts in the index.html or global css."
+  },
+  "spacing_and_layout": {
+    "container_padding": "p-6 md:p-10 lg:p-16",
+    "grid_system": "Use 'The Control Room' grid for the dashboard with crisp 1px borders. Use tight gaps (gap-4 or gap-6) for data sections. Every pixel must be utilized. Use 'h-full' to stretch matching neighbors.",
+    "border_radius": "rounded-none or max rounded-sm (2px). Keep edges sharp for the editorial/newspaper feel."
+  },
+  "surfaces_and_micro_themes": {
+    "cards": "Flat background (bg-white), 1px subtle but stark border (border-black/20). NO drop shadows. On hover, darken the border to border-black and slight lift (-translate-y-1) with a sharp hard shadow like shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] optionally for interactive elements.",
+    "header": "Solid background (bg-[#F4F2EF] or bg-white) with a hard thick bottom border (border-b-2 border-black). Do NOT use glassmorphism. It should feel like the masthead of a newspaper.",
+    "buttons": "Primary CTA: bg-black text-white hover:bg-black/80 rounded-none. Secondary: bg-transparent text-black border border-black hover:bg-black/5 rounded-none.",
+    "ai_insight_card": "Highlight AI insights with a subtle pale yellow background (bg-[#FFF9E6]) and a left border (border-l-4 border-[#E9C46A]) to indicate machine intelligence/summary."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Crisp and immediate. Text links should feature an underline animation. Cards lift slightly. Use transition-transform 0.2s ease.",
+    "entrance_animations": "Staggered fade-in and slight slide-up (translate-y-2) for dashboard items using Framer Motion.",
+    "loading": "Use an ASCII art or typewriter effect loader to lean into the terminal/editorial vibe."
+  },
+  "icons_and_assets": {
+    "icon_library": "@phosphor-icons/react",
+    "icon_style": "Duotone or bold weight for crispness against the light background.",
+    "media": [
+      {
+        "category": "hero_texture",
+        "description": "Abstract typography background for empty states or digest covers.",
+        "url": "https://images.unsplash.com/photo-1698778539388-fd440b64dbe3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHxuZXdzcGFwZXIlMjB0eXBvZ3JhcGh5JTIwYWJzdHJhY3QlMjBsYXlvdXR8ZW58MHx8fHwxNzc3MjkwMjE1fDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "empty_state_texture",
+        "description": "Artistic newspaper close-up for archive empty states.",
+        "url": "https://images.pexels.com/photos/5138716/pexels-photo-5138716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "competitor_logos",
+        "description": "Use this generic sleek logo as a placeholder for competitors lacking a logo.",
+        "url": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxjb21wZXRpdG9yJTIwYnJhbmQlMjBsb2dvc3xlbnwwfHx8fDE3NzcyOTAyMTV8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "component_instructions": {
+    "tables": "Go cardless. Use pure HTML/Tailwind tables with border-collapse, border-b border-black/10 on rows. Dense typography.",
+    "badges": "Sharp rectangular badges (rounded-none). uppercase mono font. Green for 'NEW', Red for 'DROPPED', Black for 'UPDATED'.",
+    "tabs": "Override Shadcn tabs. Use a bottom border indicator (border-b-2 border-black) for the active tab. Clean, no pills.",
+    "testing": "All interactive elements MUST include a data-testid attribute in kebab-case."
+  },
+  "specific_page_guidelines": {
+    "daily_digest_dashboard": "Design like a morning newspaper front page. Top section should have the date in large serif font, followed by a 'Run Now / 9 AM Status' module. Use a dense masonry or bento grid for competitor updates. Each update block should clearly separate 'What Changed' (mono font, dense) from the 'AI Insight' (serif or highlighted block).",
+    "competitor_list": "A clean, dense data table. No excessive padding. Use monospace for URLs and social handles. Action buttons should be minimal icon buttons.",
+    "detail_view": "A two-column layout. Left column: Competitor profile and settings. Right column: Timeline of historical changes (scrape history). Use a vertical line (border-l border-black/20) with dots for the timeline."
+  }
+}
